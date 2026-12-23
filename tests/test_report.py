@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT / "src"))
 import facts as F
 from gate import compare, config, gate
 from score import score
-from write import CHOSEN, catalogue, rounded, write
+from write import CHOSEN, WORDS, catalogue, in_words, rounded, write
 
 pytestmark = pytest.mark.skipif(not (ROOT / "data").exists(), reason="public files not downloaded")
 
@@ -67,3 +67,22 @@ def test_comparison_is_current():
 def test_sentences_are_unique(facts):
     allowed = catalogue(facts)
     assert len(set(allowed.values())) == len(allowed)
+
+
+@pytest.mark.parametrize("value,words", [
+    (0.9, "almost unchanged (+0.9%)"), (-0.9, "almost unchanged (-0.9%)"), (1.0, "slightly up (+1.0%)"),
+    (23.47, "up by nearly a quarter (+23.5%)"), (24.96, "up by just over a quarter (+25.0%)"),
+    (-47.0, "down by nearly half (-47.0%)"), (100.0, "about doubled (+100.0%)"),
+    (180.0, "more than doubled (+180.0%)"), (11.72, "up 11.7%"), (-97.0, "down 97.0%"),
+])
+def test_dictionary(value, words):
+    assert in_words(value, "last year") == f"{words} from last year"
+
+
+def test_dictionary_has_no_overlap():
+    for a, b in zip(WORDS, WORDS[1:]):
+        assert a["from"] < a["below"] <= b["from"]
+
+
+def test_doubled_is_impossible_this_month(facts):
+    assert not any("doubled" in s for s in catalogue(facts).values())

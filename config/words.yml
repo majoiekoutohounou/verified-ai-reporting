@@ -1,0 +1,12 @@
+# Business dictionary: which words a change is allowed to use.
+# Bounds are sizes of change in %, after rounding to one decimal: from <= size < below.
+# Any size not listed gets the figure alone, with no adjective.
+# Approved by: ____________________
+- {from: 0, below: 1, both: "almost unchanged"}
+- {from: 1, below: 3, up: "slightly up", down: "slightly down"}
+- {from: 22, below: 25, up: "up by nearly a quarter", down: "down by nearly a quarter"}
+- {from: 25, below: 28, up: "up by just over a quarter", down: "down by just over a quarter"}
+- {from: 45, below: 50, up: "up by nearly half", down: "down by nearly half"}
+- {from: 50, below: 55, up: "up by just over half", down: "down by just over half"}
+- {from: 95, below: 105, up: "about doubled"}
+- {from: 105, below: 1000000, up: "more than doubled"}

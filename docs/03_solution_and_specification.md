@@ -33,6 +33,23 @@ flowchart TD
 
 It selects the sentences that matter this month, orders them and can suggest questions for the person who writes the comment. In this repository that choice is a fixed list: **the AI step is specified, not built**.
 
+## The business dictionary
+
+Figures alone make a dry text, and words are where reports go wrong. So each word has a numeric meaning, written in [`config/words.yml`](../config/words.yml):
+
+| Words | Allowed when the change is |
+|---|---|
+| almost unchanged | under 1% |
+| slightly up, slightly down | from 1% to under 3% |
+| up by nearly a quarter | from 22% to under 25% |
+| about doubled | from 95% to under 105% |
+
+Here, waits of over 12 hours for a bed rose by 23.5% in a year. The report may say "up by nearly a quarter". It cannot say "doubled", and it cannot say "exploded", because that word is not in the dictionary.
+
+**Why before writing and not after.** Used to check a free text, a dictionary is never complete: someone always finds a new word. Used to write, it does not need to be complete. A missing word is simply never used, and the figure stands alone.
+
+The bounds are choices, not laws. The person in charge approves them once, in writing. The figure always stays next to the words.
+
 ## Price of this choice
 
-The text is drier. That is deliberate: a report that will be signed needs to be right before it needs to be elegant.
+The style stays plain. That is deliberate: a report that will be signed needs to be right before it needs to be elegant.

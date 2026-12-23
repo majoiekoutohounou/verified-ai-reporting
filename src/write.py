@@ -7,6 +7,8 @@ import hashlib
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
+import yaml
+
 from facts import FILES, LAST_YEAR, NOW, PREVIOUS, ROOT, build
 
 MONTH = {NOW: "November 2026", PREVIOUS: "October 2026", LAST_YEAR: "November 2025"}
@@ -41,6 +43,21 @@ def change(value, unit, against):
     return f"{'up' if v > 0 else 'down'} {abs(v)}{unit} from {against}"
 
 
+WORDS = yaml.safe_load((ROOT / "config" / "words.yml").read_text())
+
+
+def in_words(value, against):
+    """Say a change with the words the dictionary allows, figure always shown."""
+    v = rounded(value)
+    side = "up" if v > 0 else "down"
+    for rule in WORDS:
+        if rule["from"] <= abs(v) < rule["below"]:
+            words = rule.get("both") or rule.get(side)
+            if words:
+                return f"{words} ({v:+}%) from {against}"
+    return change(value, "%", against)
+
+
 def catalogue(facts):
     """Every sentence the report is allowed to contain, by figure and type."""
     out = {}
@@ -48,7 +65,7 @@ def catalogue(facts):
         f = facts[m]
         out[m, "level"] = f"{name}: {f[NOW]:,} in {MONTH[NOW]}."
         for key, p in (("vs_last_year", LAST_YEAR), ("vs_previous", PREVIOUS)):
-            out[m, key] = f"{name}: {change(f[key], '%', MONTH[p])}, per day."
+            out[m, key] = f"{name}: {in_words(f[key], MONTH[p])}, per day."
     for m, name in SHARES.items():
         f = facts[m]
         out[m, "level"] = f"{name}: {rounded(f[NOW])}% in {MONTH[NOW]}."

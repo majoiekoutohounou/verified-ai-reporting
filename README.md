@@ -12,6 +12,7 @@ An AI writes the monthly activity report. It reads well. The director has to sig
 
 1. The figures come from the source system, with one definition each.
 2. Fixed sentences are filled by code. The AI only chooses and orders them.
+   A [business dictionary](config/words.yml) fixes what each word means: "nearly a quarter" is allowed from 22% to just under 25%, "doubled" only around 100%.
 3. Causes and opinions are written and signed by a person.
 
 ## Why: the test that changed my mind

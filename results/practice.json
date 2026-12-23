@@ -1,0 +1,21 @@
+{
+  "faulty_sentences": 14,
+  "stopped": 14,
+  "sound_sentences": 10,
+  "wrongly_stopped": 0,
+  "exact_verdict": 24,
+  "total": 24,
+  "by_error": {
+    "wrong number": "2/2",
+    "wrong label": "2/2",
+    "wrong period": "2/2",
+    "wrong direction": "2/2",
+    "wrong definition": "1/1",
+    "wrong unit": "1/1",
+    "month length": "1/1",
+    "unproven cause": "1/1",
+    "forecast": "1/1",
+    "judgement": "1/1"
+  },
+  "differences": []
+}

@@ -1,0 +1,50 @@
+{
+  "faulty_sentences": 22,
+  "stopped": 22,
+  "sound_sentences": 14,
+  "wrongly_stopped": 1,
+  "exact_verdict": 33,
+  "total": 36,
+  "by_error": {
+    "wrong number": "3/3",
+    "wrong label": "3/3",
+    "wrong period": "3/3",
+    "wrong direction": "3/3",
+    "wrong definition": "2/2",
+    "wrong unit": "1/1",
+    "month length": "2/2",
+    "unproven cause": "2/2",
+    "forecast": "1/1",
+    "judgement": "1/1",
+    "not in source": "1/1"
+  },
+  "differences": [
+    {
+      "id": "e06",
+      "expected": "pass",
+      "verdict": "block",
+      "why": [
+        "2,085: the source gives 2,084.5 for wait_12h_admission in 2026-11"
+      ],
+      "sentence": "On average, 2,085 patients a day waited over 12 hours for a bed once the decision to admit had been made."
+    },
+    {
+      "id": "e32",
+      "expected": "human",
+      "verdict": "block",
+      "why": [
+        "this wait starts at the decision to admit, and the sentence does not say so"
+      ],
+      "sentence": "Staff shortages pushed waits over 12 hours up by 23.5% compared with November 2025."
+    },
+    {
+      "id": "e34",
+      "expected": "human",
+      "verdict": "block",
+      "why": [
+        "2.6: the source gives 2,470,936.0 for attendances in 2026-11"
+      ],
+      "sentence": "Attendances are expected to pass 2.6 million in December."
+    }
+  ]
+}

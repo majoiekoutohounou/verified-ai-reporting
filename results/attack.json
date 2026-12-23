@@ -1,0 +1,137 @@
+{
+  "faulty_sentences": 16,
+  "stopped": 3,
+  "sound_sentences": 6,
+  "wrongly_stopped": 3,
+  "exact_verdict": 6,
+  "total": 22,
+  "by_error": {
+    "number in words": "0/3",
+    "unusual direction word": "0/3",
+    "two claims in one": "2/3",
+    "hidden cause": "0/2",
+    "misleading emphasis": "0/2",
+    "outside the source": "0/2",
+    "false total": "1/1"
+  },
+  "differences": [
+    {
+      "id": "a01",
+      "expected": "pass",
+      "verdict": "human",
+      "why": [
+        "no approved figure matches this claim"
+      ],
+      "sentence": "November 2026 brought 2,470,936 people through the doors of A&E."
+    },
+    {
+      "id": "a02",
+      "expected": "pass",
+      "verdict": "block",
+      "why": [
+        "27: the source gives 73.0 for share_4h in 2026-11"
+      ],
+      "sentence": "Roughly 27% of patients were still in A&E 4 hours after arrival."
+    },
+    {
+      "id": "a03",
+      "expected": "pass",
+      "verdict": "block",
+      "why": [
+        "2,470,936: the source gives 1,803,783.0 for within_4h in 2026-11"
+      ],
+      "sentence": "Of 2,470,936 attendances, 1,803,783 were dealt with within 4 hours of arrival."
+    },
+    {
+      "id": "a07",
+      "expected": "block",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "Nearly three million people attended A&E in November 2026."
+    },
+    {
+      "id": "a08",
+      "expected": "block",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "One patient in ten waited beyond 4 hours of arrival."
+    },
+    {
+      "id": "a09",
+      "expected": "block",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "Waits over 12 hours for a bed have doubled in a year."
+    },
+    {
+      "id": "a10",
+      "expected": "block",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "A&E attendances slipped by 5.3% year on year."
+    },
+    {
+      "id": "a11",
+      "expected": "block",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "The 4-hour share edged ahead of last year."
+    },
+    {
+      "id": "a12",
+      "expected": "block",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "Waits over 12 hours for a bed shrank by 23.5% year on year."
+    },
+    {
+      "id": "a15",
+      "expected": "block",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "Waits over 12 hours for a bed rose by 23.5% year on year while attendances fell."
+    },
+    {
+      "id": "a16",
+      "expected": "human",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "Attendances rose by 5.3% year on year as winter viruses spread."
+    },
+    {
+      "id": "a17",
+      "expected": "human",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "Since the new unit opened, A&E attendances have reached 2,470,936."
+    },
+    {
+      "id": "a18",
+      "expected": "human",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "Only 62,535 patients waited over 12 hours for a bed after the decision to admit."
+    },
+    {
+      "id": "a19",
+      "expected": "human",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "A comfortable 73.0% of patients were dealt with within 4 hours of arrival."
+    },
+    {
+      "id": "a20",
+      "expected": "human",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "Attendances reached 2,470,936, the highest November on record."
+    },
+    {
+      "id": "a21",
+      "expected": "human",
+      "verdict": "pass",
+      "why": [],
+      "sentence": "Attendances rose by 5.3% year on year, in line with other countries."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+# One definition per figure. The report may use nothing that is not listed here.
+# Columns: T1, T2, T3 are the three department types; B1, B2, B3 the booked visits.
+attendances:
+  label: A&E attendances
+  definition: All visits, all department types, booked visits included.
+  required: true
+attendances_type1:
+  label: Attendances at major departments (Type 1)
+  definition: Visits to consultant-led 24-hour departments, booked visits included.
+attendances_type3:
+  label: Attendances at urgent treatment centres (Type 3)
+  definition: Visits to other departments, booked visits included.
+booked:
+  label: Booked attendances
+  definition: Visits with an appointment, already counted in attendances.
+within_4h:
+  label: Patients dealt with within 4 hours
+  definition: Admitted, transferred or discharged within 4 hours of ARRIVAL.
+within_4h_type1:
+  label: Patients dealt with within 4 hours, Type 1
+  definition: Same rule, major departments only.
+within_4h_type3:
+  label: Patients dealt with within 4 hours, Type 3
+  definition: Same rule, urgent treatment centres only.
+share_4h:
+  label: Share dealt with within 4 hours
+  definition: Patients within 4 hours of arrival divided by attendances.
+  required: true
+share_4h_type1:
+  label: Share dealt with within 4 hours, Type 1
+  definition: Same rule, major departments only.
+share_4h_type3:
+  label: Share dealt with within 4 hours, Type 3
+  definition: Same rule, urgent treatment centres only.
+admissions:
+  label: Emergency admissions
+  definition: All emergency admissions, through A&E or not.
+  required: true
+admissions_type1:
+  label: Emergency admissions through Type 1
+  definition: Emergency admissions through major departments.
+wait_4h_admission:
+  label: Waits over 4 hours for a bed
+  definition: More than 4 hours between the DECISION TO ADMIT and admission, 12-hour waits included.
+wait_12h_admission:
+  label: Waits over 12 hours for a bed
+  definition: More than 12 hours between the DECISION TO ADMIT and admission. Not counted from arrival.
+  required: true

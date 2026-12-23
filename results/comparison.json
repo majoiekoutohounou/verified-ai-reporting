@@ -1,0 +1,17 @@
+{
+  "practice": {
+    "faulty": 14,
+    "stopped_by_checker": 14,
+    "stopped_by_gate": 14
+  },
+  "exam": {
+    "faulty": 22,
+    "stopped_by_checker": 22,
+    "stopped_by_gate": 22
+  },
+  "attack": {
+    "faulty": 16,
+    "stopped_by_checker": 3,
+    "stopped_by_gate": 16
+  }
+}

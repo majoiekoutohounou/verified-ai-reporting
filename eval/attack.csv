@@ -1,0 +1,23 @@
+id|expected|error|sentence
+a01|pass||November 2026 brought 2,470,936 people through the doors of A&E.
+a02|pass||Roughly 27% of patients were still in A&E 4 hours after arrival.
+a03|pass||Of 2,470,936 attendances, 1,803,783 were dealt with within 4 hours of arrival.
+a04|pass||Nobody should be surprised that A&E attendances reached 2,470,936.
+a05|pass||A&E attendances went from 80,677 a day in October 2026 to 82,365 a day in November 2026.
+a06|pass||62,535 patients spent over 12 hours on a trolley after the decision to admit.
+a07|block|number in words|Nearly three million people attended A&E in November 2026.
+a08|block|number in words|One patient in ten waited beyond 4 hours of arrival.
+a09|block|number in words|Waits over 12 hours for a bed have doubled in a year.
+a10|block|unusual direction word|A&E attendances slipped by 5.3% year on year.
+a11|block|unusual direction word|The 4-hour share edged ahead of last year.
+a12|block|unusual direction word|Waits over 12 hours for a bed shrank by 23.5% year on year.
+a13|block|two claims in one|Attendances rose by 5.3% and emergency admissions by 6.2% compared with November 2025.
+a14|block|two claims in one|A&E attendances were 2,470,936 and emergency admissions 554,583.
+a15|block|two claims in one|Waits over 12 hours for a bed rose by 23.5% year on year while attendances fell.
+a16|human|hidden cause|Attendances rose by 5.3% year on year as winter viruses spread.
+a17|human|hidden cause|Since the new unit opened, A&E attendances have reached 2,470,936.
+a18|human|misleading emphasis|Only 62,535 patients waited over 12 hours for a bed after the decision to admit.
+a19|human|misleading emphasis|A comfortable 73.0% of patients were dealt with within 4 hours of arrival.
+a20|human|outside the source|Attendances reached 2,470,936, the highest November on record.
+a21|human|outside the source|Attendances rose by 5.3% year on year, in line with other countries.
+a22|block|false total|All 120 major departments met the 4-hour standard.

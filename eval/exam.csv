@@ -1,0 +1,37 @@
+id|expected|error|sentence
+e01|pass||Hospitals saw 2,470,936 A&E visits during the month.
+e02|pass||Demand grew: A&E attendances were up 5.3% on November 2025.
+e03|pass||Just under three quarters of patients (73.0%) were admitted, transferred or discharged within 4 hours of arrival.
+e04|pass||The 4-hour share was 74.2% a year earlier and is 73.0% now.
+e05|pass||Emergency admissions reached 545,583.
+e06|pass||On average, 2,085 patients a day waited over 12 hours for a bed once the decision to admit had been made.
+e07|pass||Type 1 departments treated 59.1% of patients within 4 hours of arrival, against 60.3% in November 2025.
+e08|pass||About 2.47 million people attended A&E in November 2026.
+e09|pass||In all, 144,599 patients waited over 4 hours between the decision to admit and admission.
+e10|pass||The 4-hour share fell by 1.0 percentage points compared with October 2026.
+e11|pass||Emergency admissions per day increased by 1.4% from October 2026.
+e12|pass||Attendances at urgent treatment centres were 3.7% higher than a year earlier.
+e13|pass||Compared with November 2025, long waits of over 12 hours for a bed after the decision to admit climbed 23.5%.
+e14|pass||Major departments received 1,540,536 attendances in November 2026.
+e15|block|wrong number|Hospitals saw 2,407,936 A&E visits during the month.
+e16|block|wrong number|Emergency admissions were up 6.2% on November 2025.
+e17|block|wrong number|On average, 2,850 patients a day waited over 12 hours for a bed once the decision to admit had been made.
+e18|block|wrong label|Urgent treatment centres dealt with 59.1% of patients within 4 hours of arrival.
+e19|block|wrong label|In all, 62,535 patients waited over 4 hours between the decision to admit and admission.
+e20|block|wrong label|Attendances at major departments rose by 5.3% compared with November 2025.
+e21|block|wrong period|The 4-hour share was 73.0% a year earlier and is 74.2% now.
+e22|block|wrong period|There were 556,247 emergency admissions in November 2026.
+e23|block|wrong period|Waits over 12 hours for a bed after the decision to admit rose by 23.5% compared with October 2026.
+e24|block|wrong direction|Demand eased: A&E attendances were down 5.3% on November 2025.
+e25|block|wrong direction|Performance against the 4-hour standard strengthened compared with last year.
+e26|block|wrong direction|Fewer patients were admitted as an emergency than in November 2025.
+e27|block|wrong definition|On average, 2,085 patients a day spent over 12 hours in A&E from the moment they came in.
+e28|block|wrong definition|73.0% of patients were seen by a doctor within 4 hours.
+e29|block|wrong unit|The 4-hour share fell by 1.2% compared with November 2025.
+e30|block|month length|Emergency admissions dropped by 1.9% compared with October 2026.
+e31|block|month length|A&E was quieter than in October 2026.
+e32|human|unproven cause|Staff shortages pushed waits over 12 hours up by 23.5% compared with November 2025.
+e33|human|unproven cause|Thanks to the new triage team, 96.1% of patients at urgent treatment centres were dealt with within 4 hours of arrival.
+e34|human|forecast|Attendances are expected to pass 2.6 million in December.
+e35|human|judgement|The 73.0% result within 4 hours of arrival is encouraging.
+e36|human|not in source|Most of the patients waiting for a bed were elderly.

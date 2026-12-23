@@ -1,0 +1,25 @@
+id|expected|error|sentence
+p01|pass||A&E departments recorded 2,470,936 attendances in November 2026.
+p02|pass||Attendances were 5.3% higher than in November 2025.
+p03|pass||In November 2026, 73.0% of patients were dealt with within 4 hours of arrival, down from 74.0% in October 2026.
+p04|pass||There were 545,583 emergency admissions, up 2.6% on the previous year.
+p05|pass||62,535 patients waited more than 12 hours for a bed after the decision to admit.
+p06|pass||At major departments, 59.1% of patients were dealt with within 4 hours of arrival.
+p07|pass||Per day, attendances rose by 2.1% compared with October 2026.
+p08|pass||Waits over 12 hours for a bed after the decision to admit rose by 23.5% year on year.
+p09|pass||Urgent treatment centres dealt with 96.1% of patients within 4 hours of arrival.
+p10|pass||Booked attendances fell by 8.8% compared with November 2025.
+p11|block|wrong number|A&E departments recorded 2,740,936 attendances in November 2026.
+p12|block|wrong number|There were 554,583 emergency admissions in November 2026.
+p13|block|wrong label|There were 545,583 A&E attendances in November 2026.
+p14|block|wrong label|At major departments, 73.0% of patients were dealt with within 4 hours of arrival.
+p15|block|wrong period|In November 2026, 74.0% of patients were dealt with within 4 hours of arrival.
+p16|block|wrong period|A&E departments recorded 2,500,999 attendances in November 2026.
+p17|block|wrong direction|Attendances were 5.3% lower than in November 2025.
+p18|block|wrong direction|Waits over 12 hours for a bed after the decision to admit improved compared with last year.
+p19|block|wrong definition|62,535 patients waited more than 12 hours after arriving at A&E.
+p20|block|wrong unit|The share of patients dealt with within 4 hours of arrival fell by 1.0% compared with October 2026.
+p21|block|month length|Attendances fell by 1.2% compared with October 2026.
+p22|human|unproven cause|Attendances rose by 5.3% year on year because of an early flu season.
+p23|human|forecast|Waits over 12 hours for a bed will keep rising in December.
+p24|human|judgement|Emergency care performed well in November 2026.
